@@ -13,10 +13,15 @@ public class Calcular_idade {
             System.out.print("Digite sua idade: ");
             int idade = sc.nextInt();
 
-            if (idade >= 18) {
-                System.out.println(nome + " é maior de idade");
-            } else {
-                System.out.println(nome + " não é maior de idade");
+            System.out.print("Digite sua altura: ");
+            Double altura = sc.nextDouble();
+
+           if (idade >= 18 && altura >= 1.60) {
+                System.out.println(nome + " está apto a servir ao exército brasileiro.");
+            } else if (idade < 18) {
+                System.out.println(nome + " não possui idade mínima");
+            } else if (altura < 1.60) {
+                System.out.println(nome + " não possui estatura mínima");
             }
             
         } catch (InputMismatchException i) {
