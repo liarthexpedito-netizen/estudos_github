@@ -11,7 +11,7 @@ public class Calcular_idade {
 
             System.out.print("Digite seu nome: ");
             String nome = sc.nextLine();
-
+            
             System.out.print("Digite sua idade: ");
             int idade = sc.nextInt();
 
