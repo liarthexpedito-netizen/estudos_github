@@ -1,9 +1,11 @@
 import java.util.InputMismatchException;
 import java.util.Scanner;
+import  java.util.Locale;
 
 public class Calcular_idade {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        Locale.setDefault(Locale.US);
 
         try {
 
