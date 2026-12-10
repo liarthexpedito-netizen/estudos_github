@@ -8,20 +8,15 @@ public class Calcular_idade  {
         String nome;
 
         try (Scanner sc = new Scanner(System.in)) {
-
             System.out.println("Digite seu nome");
             nome = sc.nextLine();
             System.out.print("Digite sua idade: ");
             idade = sc.nextInt();
-
         } catch (InputMismatchException i) {
-
             throw new Excecao_personalizada("O campo idade aceita apenas números inteiros.");
-
         }
-
+        
         System.out.println("Seu nome é " + nome + " e você tem " + idade + " de idade."); 
-
     }
 }
 
